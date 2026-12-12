@@ -15,7 +15,7 @@ target_link_libraries(${PROJECT_NAME}
     ScePgf_stub
     ScePvf_stub
     SceCommonDialog_stub
-    SceKernel_stub
+    SceLibKernel_stub
     m
 )
 vita_create_self(eboot.bin ${PROJECT_NAME})
