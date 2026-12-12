@@ -90,7 +90,7 @@ static void reset_game(void) {
 int main(void) {
     srand(20261212);
     vita2d_init();
-    font = vita2d_pgf_load_default();
+    font = vita2d_load_default_pgf();
     sceCtrlSetSamplingMode(SCE_CTRL_MODE_ANALOG);
     reset_game();
 
